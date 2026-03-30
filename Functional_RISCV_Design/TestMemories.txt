@@ -1,0 +1,76 @@
+Test Memory 1: Load Store
+
+;START
+ADDI x10, x0, 8
+ADDI x11, x0, 3
+ADDI x12, x0, -7
+SB x10, x0, #100
+SH x11, x0, #102
+SW x12, x0, #104
+
+LB x13, x0, #100
+LH x14, x0, #102
+LW x15, x0, #104
+
+SB x13, x0, #108
+SH x14, x0, #10A
+SW x15, x0, #10C
+
+STOP
+
+Test Memory 2: Recursive Algorithm an = 2(an-1) + 1 at line 64
+
+;START
+
+ADDI x2, x0, #100
+ADDI x5, x0, 1
+ADDI x6, x0, 100
+JAL x1, FOLGE
+STOP
+	
+FOLGE:
+BGEU x5, x6, BREAK
+SW x5, x2, 0
+SLLI x5, x5, 1
+ADDI x5, x5, 1
+ADDI x2, x0, 4
+JAL x3, FOLGE
+
+BREAK:
+STOP
+
+Test Memory 3: Complex program with functions const! at line 64 + const
+
+;START
+
+ADDI x2, x0, #100 ;stck ptr
+ADDI x5, x0, 6 ;const = 6
+ADDI x11, x0, 1 ;res0 = 1
+ADDI x14, x5, 0
+JAL x1, FAKUL
+STOP
+
+FAKUL:
+BEQ x14, x0, BREAKFAK
+ADDI x12, x11, 0
+ADDI x13, x14, 0
+ADDI x10, x0, 0
+JAL x3, MUL
+ADDI x11, x10, 0
+ADDI x14, x14, -1
+SW x11, x2, 0
+ADDI x2, x2, 4
+JAL x28, FAKUL
+
+MUL:
+BEQ x13, x0, BREAKMUL
+ADD x10, x10, x12
+ADDI x13, x13, -1
+JAL x28, MUL
+
+BREAKMUL:
+JALR x28, x3, 0 
+
+BREAKFAK:
+SW x11, x2, 0
+JALR x28, x1, 0

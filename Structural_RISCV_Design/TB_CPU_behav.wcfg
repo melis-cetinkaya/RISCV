@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="TB_CPU_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="TB_CPU" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="26.801 ns"></ZoomEndTime>
+      <Cursor1Time time="1,000.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="163"></NameColumnWidth>
+      <ValueColumnWidth column_width="127"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="52" />
+   <wvobject fp_name="/TB_CPU/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/res" type="logic">
+      <obj_property name="ElementShortName">res</obj_property>
+      <obj_property name="ObjectShortName">res</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/Dmem" type="logic">
+      <obj_property name="ElementShortName">Dmem</obj_property>
+      <obj_property name="ObjectShortName">Dmem</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/Pmem" type="logic">
+      <obj_property name="ElementShortName">Pmem</obj_property>
+      <obj_property name="ObjectShortName">Pmem</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/mem_r_w" type="logic">
+      <obj_property name="ElementShortName">mem_r_w</obj_property>
+      <obj_property name="ObjectShortName">mem_r_w</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/mem_ad_typ" type="array">
+      <obj_property name="ElementShortName">mem_ad_typ[1:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_ad_typ[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/mem_out_data" type="array">
+      <obj_property name="ElementShortName">mem_out_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_out_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/mem_in_data" type="array">
+      <obj_property name="ElementShortName">mem_in_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_in_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/mem_addr" type="array">
+      <obj_property name="ElementShortName">mem_addr[17:0]</obj_property>
+      <obj_property name="ObjectShortName">mem_addr[17:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/PC_out" type="array">
+      <obj_property name="ElementShortName">PC_out[17:0]</obj_property>
+      <obj_property name="ObjectShortName">PC_out[17:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/rd_in" type="array">
+      <obj_property name="ElementShortName">rd_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/enable" type="logic">
+      <obj_property name="ElementShortName">enable</obj_property>
+      <obj_property name="ObjectShortName">enable</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/rs1_out" type="array">
+      <obj_property name="ElementShortName">rs1_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rs1_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/rs2_out" type="array">
+      <obj_property name="ElementShortName">rs2_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rs2_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/addr_rs1" type="array">
+      <obj_property name="ElementShortName">addr_rs1[4:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_rs1[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/addr_rs2" type="array">
+      <obj_property name="ElementShortName">addr_rs2[4:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_rs2[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/addr_rd" type="array">
+      <obj_property name="ElementShortName">addr_rd[4:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_rd[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/enab" type="array">
+      <obj_property name="ElementShortName">enab[31:0]</obj_property>
+      <obj_property name="ObjectShortName">enab[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out1" type="array">
+      <obj_property name="ElementShortName">d_out1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out2" type="array">
+      <obj_property name="ElementShortName">d_out2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out3" type="array">
+      <obj_property name="ElementShortName">d_out3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out4" type="array">
+      <obj_property name="ElementShortName">d_out4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out5" type="array">
+      <obj_property name="ElementShortName">d_out5[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out5[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out6" type="array">
+      <obj_property name="ElementShortName">d_out6[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out6[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out7" type="array">
+      <obj_property name="ElementShortName">d_out7[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out7[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out8" type="array">
+      <obj_property name="ElementShortName">d_out8[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out8[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out9" type="array">
+      <obj_property name="ElementShortName">d_out9[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out9[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out10" type="array">
+      <obj_property name="ElementShortName">d_out10[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out10[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out11" type="array">
+      <obj_property name="ElementShortName">d_out11[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out11[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out12" type="array">
+      <obj_property name="ElementShortName">d_out12[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out12[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out13" type="array">
+      <obj_property name="ElementShortName">d_out13[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out13[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out14" type="array">
+      <obj_property name="ElementShortName">d_out14[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out14[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out15" type="array">
+      <obj_property name="ElementShortName">d_out15[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out15[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out16" type="array">
+      <obj_property name="ElementShortName">d_out16[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out16[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out17" type="array">
+      <obj_property name="ElementShortName">d_out17[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out17[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out18" type="array">
+      <obj_property name="ElementShortName">d_out18[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out18[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out19" type="array">
+      <obj_property name="ElementShortName">d_out19[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out19[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out20" type="array">
+      <obj_property name="ElementShortName">d_out20[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out20[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out21" type="array">
+      <obj_property name="ElementShortName">d_out21[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out21[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out22" type="array">
+      <obj_property name="ElementShortName">d_out22[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out22[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out23" type="array">
+      <obj_property name="ElementShortName">d_out23[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out23[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out24" type="array">
+      <obj_property name="ElementShortName">d_out24[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out24[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out25" type="array">
+      <obj_property name="ElementShortName">d_out25[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out25[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out26" type="array">
+      <obj_property name="ElementShortName">d_out26[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out26[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out27" type="array">
+      <obj_property name="ElementShortName">d_out27[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out27[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out28" type="array">
+      <obj_property name="ElementShortName">d_out28[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out28[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out29" type="array">
+      <obj_property name="ElementShortName">d_out29[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out29[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out30" type="array">
+      <obj_property name="ElementShortName">d_out30[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out30[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_out31" type="array">
+      <obj_property name="ElementShortName">d_out31[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_out31[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/TB_CPU/uut/RF/d_in" type="array">
+      <obj_property name="ElementShortName">d_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d_in[31:0]</obj_property>
+   </wvobject>
+</wave_config>
