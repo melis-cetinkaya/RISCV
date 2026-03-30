@@ -53,7 +53,6 @@ The designs target the **RV32I** base integer ISA, which includes:
 ## Design Notes
 
 - The structural and functional models are designed to be **functionally equivalent** — both implement the same RV32I behavior, just at different abstraction levels.
-- The memory model comparison in `Two_Type_Memory_Model` highlights the trade-offs in instruction/data bus width, access conflicts, and pipeline implications.
 - Designs were verified through VHDL testbenches targeting representative RV32I instruction sequences.
 
 ---
